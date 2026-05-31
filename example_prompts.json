@@ -1,0 +1,7 @@
+{
+  "title": "Conversation Driven Design POC",
+  "domain": "AI-assisted community care coordination",
+  "example_iteration_1": "We are designing a community care coordination platform.\n\nA patient app sends symptom updates to an intake API.\nThe intake API writes events to a care database.\nThe intake API publishes triage requests to a triage queue.\nA triage worker reads from the triage queue and calls an LLM assessment service.\nThe LLM assessment service uses a clinical knowledge repository.\nThe triage worker notifies a clinician dashboard.\nThe clinician dashboard reads from the care database.\n\nDecision: keep the LLM assessment service advisory only; clinicians remain accountable.",
+  "example_iteration_2": "Add a family portal.\nThe family portal reads from the care database.\nThe clinician dashboard notifies the family portal.\nDecision: family members see only patient-approved updates.",
+  "example_iteration_3": "Add an audit service.\nThe intake API sends audit events to the audit service.\nThe triage worker sends audit events to the audit service.\nThe audit service writes to an audit database.\nDecision: every AI recommendation must be auditable."
+}

@@ -1,0 +1,8 @@
+.git
+.specstory
+.venv
+.vscode
+__pycache__
+*.pyc
+design_data
+*.log
